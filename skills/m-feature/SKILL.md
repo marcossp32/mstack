@@ -1,7 +1,6 @@
 ---
 name: m-feature
-description: Takes a feature through the whole cycle without help, from a spec or any description of what has to be built to a pull request that proves it works. Use when /m-feature is run with a spec, an issue or a description, to start that feature or resume it.
-disable-model-invocation: true
+description: Takes a feature through the whole cycle without help, from a spec or any description of what has to be built to a pull request that proves it works. Use only when m-feature is asked for by name, typed as /m-feature or in a request to run it or hand it to an agent, with a spec, an issue or a description, to start that feature or resume it. Never pick it because a task looks like a feature, since running it is permission to commit, push and open a pull request without asking.
 ---
 
 # m-feature
