@@ -94,7 +94,7 @@ Credentials the app needs are read only from environment variables, and never wr
 
 ## How it works
 
-`/m-feature` only runs when you type it. It directs the work and answers for the result; each part of the cycle is done by the skill or agent that does it best.
+`m-feature` runs when you type `/m-feature`, or when you ask Claude by name to run it or hand it to an agent; it never starts on its own. It directs the work and answers for the result; each part of the cycle is done by the skill or agent that does it best.
 
 ```
 1 Start        check the tracker, host, tools and credentials · resume or create the feature branch
@@ -129,7 +129,7 @@ When a skill asks for a model tier, pass it to the Agent tool as:
 
 | Skill | What it does | Runs in |
 |---|---|---|
-| `m-feature` | Takes a feature from spec to pull request, directing the others. Only runs when you type `/m-feature` | Main chat |
+| `m-feature` | Takes a feature from spec to pull request, directing the others. Only runs when asked for by name | Main chat, or an agent you ask for |
 | `m-scan` | Investigates the repo before a change: installed versions, available libraries, how it does similar things, how it is tested, what already solves the problem | Main chat, parallel agents per area |
 | `m-research` | Answers factual questions (limits, timeouts, library behavior, version changes, standards) from the sources with authority, each with a verbatim quote and its link | Fresh agent |
 | `m-debate` | Five fresh agents with different models investigate the same question separately and return their verdicts with sources; it does not decide for you | Main chat, 5 agents |
